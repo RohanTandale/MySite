@@ -1,0 +1,51 @@
+ /* -----------------
+       Custom styles
+       -----------------*/
+    :root{
+      --accent: #0069ff;
+      --muted: #6c757d;
+      --card-shadow: 0 6px 18px rgba(15,23,42,0.06);
+    }
+
+    body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+
+    /* Navbar tweaks */
+    .navbar-brand { font-weight: 700; letter-spacing: .3px; }
+    .form-control:focus { box-shadow: none; border-color: var(--accent); }
+
+    /* Carousel tweaks */
+    .carousel-caption { background: rgba(0,0,0,0.35); padding: 1rem; border-radius: .5rem; }
+    .carousel-item img{ object-fit: cover; height: 520px; width:100%; }
+
+    /* Custom flex section */
+    .features { display:flex; gap:1rem; margin-top: 2.5rem; }
+    .feature-card { flex:1; display:flex; align-items:flex-start; gap:1rem; padding:1rem; border-radius: .75rem; background: #fff; box-shadow: var(--card-shadow); }
+    .feature-card img{ width:84px; height:84px; object-fit:cover; border-radius:.5rem; }
+
+    /* Gallery grid */
+    .gallery { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin-top:2rem; }
+    .gallery img{ width:100%; height:220px; object-fit:cover; border-radius:8px; }
+
+    /* Cards section */
+    .product-card { box-shadow: var(--card-shadow); border:0; height:100%; }
+    .cta-btn { transition: transform .15s ease, box-shadow .15s ease; }
+    .cta-btn:hover{ transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+
+    /* Footer */
+    footer { background:#0f1724; color: #e6eefc; padding:2.5rem 0; }
+    footer a{ color: #cfe1ff; text-decoration:none; }
+
+    /* Back to top */
+    #backToTop{ position:fixed; right:20px; bottom:20px; display:none; z-index:999; }
+
+    /* Responsiveness */
+    @media (max-width: 991px){
+      .carousel-item img{ height:360px; }
+      .features{ flex-direction: column; }
+      .gallery img{ height:160px; }
+    }
+    @media (max-width: 576px){
+      .carousel-item img{ height:220px; }
+      .gallery{ grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 420px){ .gallery{ grid-template-columns: 1fr; } }

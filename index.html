@@ -1,0 +1,234 @@
+<!--
+  File: responsive-bootstrap-ui.html
+  Description: Single-file responsive UI built with Bootstrap 5 and custom CSS.
+  Purpose: Implements navbar (with search), carousel, flex features, CSS grid gallery (3x3), card section, and footer.
+  Notes: Replace placeholder Unsplash URLs if you want local images. Tested layout and accessibility attributes are included.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Style.css">
+  <title>Responsive Bootstrap UI — Demo</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+
+<!-- Header / Navbar -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#">MySite<span class="text-primary">UI</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-3">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cards">Products</a></li>
+        </ul>
+
+        <!-- Search form in navbar -->
+        <form class="d-flex ms-auto" role="search" aria-label="Site search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search input">
+          <button class="btn btn-primary" type="submit" aria-label="Search button"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- Carousel -->
+  <section class="mt-3">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" aria-label="Hero carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Team collaborating">
+          <div class="carousel-caption text-start">
+            <h3>Build beautiful interfaces</h3>
+            <p class="d-none d-md-block">Fast, responsive components with Bootstrap — designed for modern web apps.</p>
+            <p><a class="btn btn-lg btn-primary" href="#features">Get started</a></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1526378728415-86a1f6a0d7ec?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Design mockups on desk">
+          <div class="carousel-caption">
+            <h3>Design with purpose</h3>
+            <p class="d-none d-md-block">Layouts, cards and galleries — ready to plug into your projects.</p>
+            <p><a class="btn btn-lg btn-outline-light" href="#cards">Explore cards</a></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Developer writing code">
+          <div class="carousel-caption text-end">
+            <h3>Deploy with confidence</h3>
+            <p class="d-none d-md-block">Clean markup and semantic HTML for accessibility and performance.</p>
+            <p><a class="btn btn-lg btn-primary" href="#footer">Learn more</a></p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Features: custom flex section -->
+  <section id="features" class="container">
+    <h2 class="mt-5 mb-3">Core features</h2>
+    <div class="features" role="list">
+      <div class="feature-card" role="listitem">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=200&q=80" alt="Lightning speed"/>
+        <div>
+          <h5>Fast performance</h5>
+          <p class="mb-0 text-muted">Optimized styles and reduced bundle size for snappy experiences.</p>
+        </div>
+      </div>
+
+      <div class="feature-card" role="listitem">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=200&q=80" alt="Responsive design"/>
+        <div>
+          <h5>Responsive layouts</h5>
+          <p class="mb-0 text-muted">Components adapt across devices: desktop, tablet and mobile.</p>
+        </div>
+      </div>
+
+      <div class="feature-card" role="listitem">
+        <img src="https://images.unsplash.com/photo-1542089363-5b0b0b7d3b54?auto=format&fit=crop&w=200&q=80" alt="Accessible code"/>
+        <div>
+          <h5>Accessibility</h5>
+          <p class="mb-0 text-muted">Semantic HTML, ARIA attributes and keyboard-friendly controls.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery (CSS Grid: 3 rows x 3 cols = 9 images) -->
+  <section id="gallery" class="container">
+    <h2 class="mt-5 mb-3">Photo gallery</h2>
+    <p class="text-muted">A simple 3×3 image grid using CSS Grid. Images from Unsplash (public domain-ish free images).</p>
+
+    <div class="gallery" aria-label="Image gallery">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=60" alt="City skyline">
+      <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=800&q=60" alt="Collaborative meeting">
+      <img src="https://images.unsplash.com/photo-1499955085172-a104c9463ece?auto=format&fit=crop&w=800&q=60" alt="Workspace setup">
+
+      <img src="https://images.unsplash.com/photo-1509099836639-18ba6fda6f11?auto=format&fit=crop&w=800&q=60" alt="Laptop desk">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="Teamwork">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=60" alt="Sunny office">
+
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60" alt="Coding session">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="Sketching UI">
+      <img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=800&q=60" alt="Coffee and notes">
+    </div>
+  </section>
+
+  <!-- Bootstrap Cards Section -->
+  <section id="cards" class="container">
+    <h2 class="mt-5 mb-3">Featured products</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1551033406-611cf9a9d88f?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Product 1">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Product One</h5>
+            <p class="card-text text-muted">A brief description of product one. Highlight the main benefit and target audience.</p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary cta-btn" role="button" aria-label="Buy product one">Buy now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Product 2">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Product Two</h5>
+            <p class="card-text text-muted">Short description for product two with a clear call to action to drive conversions.</p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-outline-primary cta-btn" role="button" aria-label="Learn about product two">Learn more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1526178610507-0c4e6f20a6ec?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Product 3">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Product Three</h5>
+            <p class="card-text text-muted">Concise and compelling copy that explains why users should choose this product.</p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary cta-btn" role="button" aria-label="Get product three">Get started</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer id="footer" class="mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>About</h5>
+        <p class="text-muted">A demo UI built with Bootstrap and custom CSS. Use this template as a starting point for your project or portfolio case study.</p>
+      </div>
+      <div class="col-md-3">
+        <h6>Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#cards">Products</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>Contact</h6>
+        <address class="text-muted">hello@example.com<br>+1 (555) 123-4567</address>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top border-secondary">
+      <small>&copy; <span id="year">2025</span> MySiteUI — All rights reserved.</small>
+      <div>
+        <a class="me-3" href="#top">Back to top</a>
+        <a href="#" class="text-muted" aria-label="Privacy policy">Privacy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top floating button -->
+<button id="backToTop" class="btn btn-primary rounded-circle" aria-label="Back to top"><i class="bi bi-chevron-up"></i></button>
+
+<!-- Bootstrap JS (bundle includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="" crossorigin="anonymous"></script>
+
+
+</body>
+</html>
